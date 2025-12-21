@@ -12,12 +12,12 @@ The project features a clean UI, real-time chat interaction, and a typing indica
  Lightweight and easy to run locally
 
 # Tech Stack
-# 1.Frontend*
+ 1.Frontend
 HTML5
 CSS3
 JavaScript (Fetch API)
 
-# 2.Backend*
+ 2.Backend
 Go (Golang)
 Net/HTTP package
 Ollama API (LLaMA 3 model)
@@ -43,7 +43,7 @@ ollama pull llama3
 
 # How to Run the Project
 1️. Clone the repository
-git clone https://github.com/your-username/smart-ai-chatbot.git
+git clone(https://github.com/Janhavi-gayakwad/go-language-project/tree/main/chatbot)
 cd smart-ai-chatbot
 
 2️. Start Ollama
@@ -67,6 +67,6 @@ Response is displayed in the chat UI
 Clean chat layout with user and bot messages, animated typing indicator, and responsive design.
 
 # Screenshots
-
+https://github.com/Janhavi-gayakwad/go-language-project/tree/main/chatbot/screenshot
 
 
